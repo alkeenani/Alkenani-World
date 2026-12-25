@@ -1,253 +1,91 @@
-# Alkenani Landing Page
+# Alkenani World
 
-A fully responsive static landing page built using **HTML5** and **CSS3**.
-This project demonstrates building a large-scale, multi-section website with clean structure,
-modern UI design, reusable components, and smooth CSS animations — without using any JavaScript frameworks.
+A large, multi-section landing page — articles, gallery, features, testimonials, team, services, skills, events, pricing, videos, stats, and a discount form — built with HTML, CSS, and a touch of JavaScript for animated skill bars and counters.
 
----
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
-## 🌍 Live Overview
+**Live demo:** https://alkenani-world.netlify.app/
 
-The website contains many real-world sections commonly used in professional websites such as
-articles, services, pricing plans, testimonials, events, and more.
+![Alkenani World landing section](docs/screenshot.svg)
 
----
-## 🌍 Live Demo
+## Sections
 
-🔗 **Website URL:**
+- **Header** — navigation with a mega menu
+- **Landing** — hero with illustration and animated scroll-down arrow
+- **Articles** — article cards with read-more links
+- **Gallery** — image gallery with hover effects
+- **Features** — feature cards (quality, time, passion)
+- **Testimonials** — customer review cards with star ratings
+- **Team Members** — team cards with social links
+- **Services** — services grid
+- **Our Skills** — animated progress bars that fill when scrolled into view
+- **How It Works** — work-step cards
+- **Latest Events** — event block with countdown-style units and subscribe form
+- **Pricing Plans** — three pricing tiers with a highlighted popular plan
+- **Top Videos** — video list with preview pane
+- **Statistics** — counters that count up on scroll
+- **Discount** — discount request form beside an illustration
+- **Footer** — links, contact info, and gallery thumbnails
 
+## Features
 
-https://alkenani-world.netlify.app/
+- Fully responsive design (mobile / tablet / desktop)
+- Mega menu navigation
+- Scroll-triggered animations: skill bars fill and stat counters count up when their section enters the viewport (`js/main.js`)
+- Pure-CSS keyframe animations (up-and-down, bouncing, left/right move, flash, change-background)
+- Reusable components: containers, main headings, cards, buttons, decorative dots and spikes
+- Font Awesome icons and the Cairo typeface
 
+## Tech stack
 
-## ✨ Features
+- **HTML5** — single-page semantic structure (`index.html`)
+- **CSS3** — large custom stylesheet (`css/Style.css`) with variables, Flexbox/Grid, media queries, and `@keyframes`; `normalize.css` reset
+- **Vanilla JavaScript** — scroll-triggered skill bars and counters (`js/main.js`)
+- **Font Awesome** (bundled) and **Google Fonts (Cairo)**
 
-- Fully responsive design (Mobile / Tablet / Desktop)
-- Clean and semantic HTML structure
-- Advanced CSS styling and layout
-- Mega Menu navigation
-- Smooth hover effects and animations
-- Reusable global components
-- Organized and scalable CSS architecture
-- No JavaScript – pure HTML & CSS
+## Getting started
 
----
+No build step or dependencies:
 
-## 🧱 Website Sections
+```bash
+git clone https://github.com/alkeenani/Alkenani-World.git
+cd Alkenani-World
+```
 
-- Header with Mega Menu
-- Landing Section
-- Articles
-- Gallery
-- Features
-- Testimonials
-- Team Members
-- Services
-- Our Skills (Progress Bars)
-- How It Works
-- Latest Events (Countdown UI)
-- Pricing Plans
-- Top Videos
-- Statistics
-- Discount Request Form
-- Footer
+Open `index.html` in your browser, or serve the folder:
 
----
+```bash
+python -m http.server 8000
+# then open http://localhost:8000
+```
 
-## 🎨 CSS Highlights
+## Project structure
 
-- CSS Variables for colors, spacing, and transitions
-- Flexbox & CSS Grid layouts
-- Media Queries for responsiveness
-- Custom animations using `@keyframes`
-- Reusable components such as:
-  - Containers
-  - Headings
-  - Cards
-  - Buttons
-  - Decorative elements (dots, spikes)
-
----
-
-## 🎞 Animations Used
-
-- up-and-down
-- bouncing
-- left-move / right-move
-- flash
-- go-arrow
-- change-background
-
-All animations are implemented using pure CSS.
-
----
-
-## 🛠 Technologies Used
-
-- HTML5
-- CSS3
-- Google Fonts (Cairo)
-- Font Awesome
-- Normalize.css
-
----
-
-## 📂 Project Structure
-
-project-folder/
-│
-├── index.html
+```text
+Alkenani-World/
+├── index.html          # All page sections
 ├── css/
-│ ├── normalize.css
-│ ├── all.min.css
-│ └── Style.css
-├── img/
-│ └── All images and assets
+│   ├── Style.css       # Main styles and animations
+│   ├── normalize.css   # CSS reset
+│   └── all.min.css     # Font Awesome
+├── js/
+│   └── main.js         # Scroll-triggered skill bars and counters
+├── img/                # Section images and avatars (WebP)
+└── webfonts/           # Font Awesome webfonts
+```
 
-yaml
-Copy code
+## What I learned
 
----
+- Scaling a stylesheet to 15+ sections without losing consistency — variables, shared headings, and card patterns
+- CSS animation techniques: keyframes, hover transitions, and decorative pseudo-elements
+- Triggering animations from scroll position with plain JavaScript
 
-## ▶️ How to Run the Project
+## Author
 
-1. Download or clone the repository.
-2. Open `index.html` using any modern web browser.
-3. Browse the website and explore all sections.
+**Mohamed Ebrahim** — MERN Stack / Front-End Developer
 
----
-
-## 🎯 Project Purpose
-
-This project was created to practice and demonstrate:
-- Writing structured and semantic HTML
-- Advanced CSS layout techniques
-- Building full landing pages from scratch
-- Responsive web design
-- Clean and maintainable front-end code
-
----
-
-## 👤 Author
-
-**Moahmed Alkenani**
-
----
-
-Made with ❤️ using HTML & CSS
-
----
-
-# ─────────────────────────────
-# النسخة العربية
-# ─────────────────────────────
-
-# موقع Alkenani
-
-موقع **Alkenani** هو موقع Landing Page ثابت (Static Website) تم تطويره باستخدام  
-**HTML5** و **CSS3** فقط، ويحتوي على تصميم حديث وعدد كبير من الأقسام المستخدمة في المواقع الاحترافية.
-
----
-
-## ✨ مميزات الموقع
-
-- تصميم متجاوب مع جميع أحجام الشاشات
-- هيكل HTML منظم وسليم
-- تنسيقات CSS متقدمة
-- قائمة تنقل تحتوي على Mega Menu
-- تأثيرات Hover وحركات CSS ناعمة
-- مكونات عامة قابلة لإعادة الاستخدام
-- كود منظم وقابل للتطوير
-- بدون استخدام JavaScript
-
----
-
-## 🧱 أقسام الموقع
-
-- الهيدر مع Mega Menu
-- الصفحة الرئيسية
-- المقالات
-- معرض الصور
-- المميزات
-- آراء العملاء
-- فريق العمل
-- الخدمات
-- المهارات
-- طريقة العمل
-- الأحداث
-- خطط الأسعار
-- الفيديوهات
-- الإحصائيات
-- طلب خصم
-- الفوتر
-
----
-
-## 🎨 مميزات CSS
-
-- استخدام CSS Variables للتحكم في الألوان والمسافات
-- Flexbox و Grid
-- Media Queries لعمل Responsive Design
-- Animations باستخدام `@keyframes`
-- مكونات عامة مثل:
-  - Container
-  - العناوين
-  - الكروت
-  - الأزرار
-  - عناصر زخرفية
-
----
-
-## 🛠 التقنيات المستخدمة
-
-- HTML5
-- CSS3
-- Google Fonts (خط Cairo)
-- Font Awesome
-- Normalize.css
-
----
-
-## 📁 هيكل المشروع
-
-project-folder/
-│
-├── index.html
-├── css/
-│ ├── normalize.css
-│ ├── all.min.css
-│ └── Style.css
-├── img/
-│ └── جميع الصور المستخدمة
-
-yaml
-Copy code
-
----
-
-## ▶️ طريقة التشغيل
-
-1. تحميل المشروع أو نسخه.
-2. فتح ملف `index.html` في أي متصفح حديث.
-3. تصفح الموقع.
-
----
-
-## 🎯 هدف المشروع
-
-تم إنشاء هذا المشروع للتدريب على:
-- HTML المنظم
-- CSS المتقدم
-- إنشاء مواقع كاملة متعددة الأقسام
-- التصميم المتجاوب
-- كتابة كود Front-End نظيف وقابل للتطوير
-
----
-
-## 👤 المطور
-
-**Mohamed Alkenani**
-
----
-
-تم التطوير بكل ❤️ باستخدام HTML & CSS
+- Portfolio: https://my-portfolio-alkenani.vercel.app/
+- LinkedIn: https://www.linkedin.com/in/mohamed-alkenani/
+- GitHub: [@alkeenani](https://github.com/alkeenani)
